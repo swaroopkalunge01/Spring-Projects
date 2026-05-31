@@ -1,0 +1,21 @@
+<beans xmlns="http://www.springframework.org/schema/beans"
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+xmlns:context="http://www.springframework.org/schema/context"
+xmlns:p="http://www.springframework.org/schema/context/p"
+xsi:schemaLocation="http://www.springframework.org/schema/beans
+	http://www.springframework.org/schema/beans/spring-beans.xsd
+	http://www.springframework.org/schema/context
+	http://www.springframework.org/schema/context/spring-context.xsd">
+<context:annotation-config/>
+<!-- this is our beans -->
+<bean class="com.springlifecycle.Samosa" name="s1"
+init-method="hey" destroy-method="bye">
+<property name="price" value="15"/>
+</bean>
+<bean class="com.springlifecycle.Pepsi" name="p1">
+<property name="price" value="30" />
+</bean>
+<bean class="com.springlifecycle.Example" name="example">
+<property name="subject" value="Maths" />
+</bean>
+</beans>

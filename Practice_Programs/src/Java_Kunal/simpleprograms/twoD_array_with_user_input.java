@@ -1,0 +1,41 @@
+package Java_Kunal.simpleprograms;
+import java.util.Scanner;
+public class twoD_array_with_user_input {
+
+	public static void main(String[] args) 
+	{
+		// TODO Auto-generated method stub
+Scanner scan = new Scanner(System.in);
+
+System.out.print("Enter number of rows: ");
+int rows = scan.nextInt();
+
+
+System.out.print("Enter number of columns: ");
+int columns = scan.nextInt();
+
+int[][] multidiamensionalArray= new int[rows][columns];
+//Now you can use the array like a regular
+// 2-dimensional array
+for(int i = 0; i < rows; i++) {
+
+	for(int j = 0; j < columns; j++){
+		
+		multidiamensionalArray[i][j]= (i + 1) * (j + 1);
+	}
+}
+
+for (int i = 0; i < rows; i++) {
+	for (int j = 0; j< columns; j++) {
+		System.out.print(multidiamensionalArray[i][j]+" ");
+	}
+System.out.println();
+}
+scan.close();
+	}
+}
+
+
+	
+
+

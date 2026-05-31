@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hibernate-configuration>
+    <session-factory>
+        <!-- JDBC Connection -->
+        <property name="connection.driver_class">com.mysql.cj.jdbc.Driver</property>
+        <property name="connection.url">
+            jdbc:mysql://localhost:3306/myhiber?useSSL=false&amp;allowPublicKeyRetrieval=true
+        </property>
+        <property name="connection.username">root</property>
+        <property name="connection.password">Swaroop@123</property>
+
+        <!-- Hibernate Dialect -->
+        <property name="dialect">org.hibernate.dialect.MySQLDialect</property>
+
+        <!-- Hibernate Settings -->
+        <property name="hbm2ddl.auto">update</property>
+        <property name="show_sql">true</property>
+        <property name="format_sql">true</property>
+
+        <!-- Entity Mapping -->
+        <mapping class="com.Hibernate.hibernateproject.Student"/>
+        <mapping class="onetoonemap.Question"/>
+  		<mapping class="onetoonemap.Answer"/>
+  		
+  		<mapping class="onetomanymap.Question1"/>
+  		<mapping class="onetomanymap.Answer1"/>
+  		
+  		<mapping class="manytomany.Emp" /> 
+      	<mapping class="manytomany.project" />
+      	
+    </session-factory>
+</hibernate-configuration>
